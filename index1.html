@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Student Registration</title>
+<style>
+body{
+margin:0;
+padding:0;
+font-family: Arial;
+background-color: rgba(0, 60, 255, 0.426);
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+color: aliceblue;
+}
+.container{
+width:400px;
+padding:30px;
+border-radius:15px;
+background:rgba(243, 239, 237, 0.545);
+backdrop-filter: blur(10px);
+box-shadow:0 8px 20px rgba(85, 21, 205, 0.597);}
+h2{
+text-align:center;
+margin-bottom:20px;
+color: black; }
+input,select,textarea{
+width:100%;
+border:none;
+border-bottom:1px solid gray;
+background:transparent;
+padding:8px;
+margin:10px 0;
+outline:none;
+color: rgb(9, 10, 10) }
+.gender{
+margin:10px 0;
+color: black; }
+.course input{
+width:auto;
+color: black; }
+button{
+width:45%;
+padding:10px;
+border:none;
+border-radius:20px;
+margin-top:15px;
+font-weight:bold;
+cursor:pointer;
+color:rgb(8, 8, 8);
+}.btn{
+display:flex;
+justify-content:space-between; }
+</style>
+</head>
+<body>
+<div class="container">
+<h2>Student Registration</h2>
+<form>
+<input type="text" placeholder="Enter your full name">
+<input type="tel" placeholder="Enter your mobile number">
+<input type="email" placeholder="Enter your email">
+<input type="date">
+<div class="gender"> Gender :
+<input type="radio" name="g"> Male
+<input type="radio" name="g"> Female
+</div>
+<select>
+<option>Select Blood Group</option>
+<option>A+</option>
+<option>B+</option>
+<option>O+</option>
+<option>AB+</option>
+</select>
+<select>
+<option>Select Department</option>
+<option>Computer</option>
+<option>Mechanical</option>
+<option>Civil</option>
+<option>Electrical</option>
+</select>
+<div class="course">
+<b>Course :</b>
+<input type="checkbox"> C
+<input type="checkbox"> C++
+<input type="checkbox"> Java
+<input type="checkbox"> HTML
+</div>
+<b><textarea placeholder="Address">Address:</textarea></b>
+<div class="btn">
+<button type="reset">Reset</button>
+<button type="submit">Register</button>
+</div>
+</form>
+</div>
+</body>
+</html>
